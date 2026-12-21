@@ -32,6 +32,26 @@ When Claude uses a tool, your request and any files you submit go to the KSL ser
 
 See the [privacy policy](https://omni.ksleow.com.my/privacy) for retention and your choices, and the [terms of service](https://omni.ksleow.com.my/terms).
 
+## Try these requests
+
+1. List the AutoCount Account Books I can access and show which are online.
+2. Show my open customer invoices for the selected company, grouped by customer and currency.
+3. Compare net sales for the last two complete months.
+4. Preview a sales invoice for Inbox review and explain the approval steps. Do not save it.
+
+## Human review
+
+Results support accounting work and do not replace professional advice. Have a qualified person check them before you rely on them. Inbox drafts are posted only after a reviewer approves them in AutoCount. For Direct actions and WhatsApp deliveries, the skills tell Claude to show a preview and wait for your explicit confirmation.
+
+## Troubleshooting
+
+- **Sign-in fails:** use the email address your administrator authorized, then reconnect the `autocount` server.
+- **An Account Book is offline:** check that the Server PC is on and the AI Agent Service is running.
+- **A tool or record is unavailable:** ask your administrator to check your license, Account Book access and permissions.
+- **A request was interrupted:** check the request, batch or delivery status before trying again, to avoid duplicates.
+
 ## Support
 
-Read the [connector guide](https://omni.ksleow.com.my/connector-guide), visit [support](https://omni.ksleow.com.my/support) or email support@ksleow.com.my.
+Read the [connector guide](https://omni.ksleow.com.my/connector-guide), visit [support](https://omni.ksleow.com.my/support) or email support@ksleow.com.my. Use the same address to report a security problem.
+
+KS Omni is developed by KSL Business Solutions Sdn Bhd, an authorized AutoCount dealer. AutoCount is a trademark of its respective owner.
