@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autocount": {
+      "type": "http",
+      "url": "https://omni.ksleow.com.my/ac-mcp"
+    }
+  }
+}

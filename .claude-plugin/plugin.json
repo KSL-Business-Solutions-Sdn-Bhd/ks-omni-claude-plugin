@@ -1,0 +1,19 @@
+{
+  "name": "ks-omni",
+  "displayName": "KS Omni",
+  "version": "1.0.6",
+  "description": "Look up AutoCount Accounting records, run reports, prepare documents for review and send approved PDFs through WhatsApp Business.",
+  "author": {
+    "name": "KSL Business Solutions Sdn Bhd",
+    "email": "support@ksleow.com.my",
+    "url": "https://ksleow.com.my"
+  },
+  "homepage": "https://ksleow.com.my/acplugin/ksomni/",
+  "license": "LicenseRef-Proprietary",
+  "keywords": ["accounting", "autocount", "invoicing", "inventory", "business"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://omni.ksleow.com.my/connector-guide",
+  "supportUrl": "https://omni.ksleow.com.my/support",
+  "privacyPolicyUrl": "https://omni.ksleow.com.my/privacy",
+  "termsOfServiceUrl": "https://omni.ksleow.com.my/terms"
+}
