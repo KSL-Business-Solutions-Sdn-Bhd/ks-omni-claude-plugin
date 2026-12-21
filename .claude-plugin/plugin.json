@@ -11,7 +11,7 @@
   "homepage": "https://ksleow.com.my/acplugin/ksomni/",
   "license": "LicenseRef-Proprietary",
   "keywords": ["accounting", "autocount", "invoicing", "inventory", "business"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://omni.ksleow.com.my/connector-guide",
   "supportUrl": "https://omni.ksleow.com.my/support",
   "privacyPolicyUrl": "https://omni.ksleow.com.my/privacy",
